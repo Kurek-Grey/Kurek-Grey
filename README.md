@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**Kurek-Grey/Kurek-Grey** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Kurek-Grey
 
-Here are some ideas to get you started:
+### Cybersecurity Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Focused on cybersecurity, secure infrastructure,
+defensive security and security research.
+
+## Technical Areas
+
+- Network Engineering & Security
+- Linux & Windows Systems
+- Cryptography
+- Programming & Automation
+- Blue Team & Red Team
+
+## Portfolio
+
+Currently building a professional cybersecurity
+portfolio focused on advanced projects, technical
+research and practical security laboratories.
+
+## Education
+
+Cybersecurity Engineering — USFX, Bolivia.
